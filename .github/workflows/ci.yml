@@ -71,6 +71,6 @@ jobs:
     needs: [markdownlint, links, prose, adr-semantics, adr-index-drift]
     runs-on: ubuntu-latest
     steps:
-      - uses: re-actors/alls-green@v1.2.2
+      - uses: re-actors/alls-green@v1.3.0
         with:
           jobs: ${{ toJSON(needs) }}
